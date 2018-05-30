@@ -1,1 +1,0 @@
-Payload_Temperature/Humidity
